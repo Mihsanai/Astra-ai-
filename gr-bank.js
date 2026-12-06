@@ -1,4 +1,4 @@
-export const GR_QUESTIONS = [
+window.GR_QUESTIONS = [
 {id:"GR-001",title:"Proper time কেন invariant?",topic:"Spacetime & SR",level:"Foundation",type:"Conceptual",question:"একটি massive particle-এর worldline বরাবর proper time-এর সংজ্ঞা দাও। আলাদা inertial observer ভিন্ন coordinate time মাপলেও proper time কেন একই?",solution:`Proper time হলো কণাটির সঙ্গে চলা ঘড়িতে মাপা সময়। Minkowski spacetime-এ (-+++) signature নিলে timelike path-এর জন্য
 \\[
 ds^2=\\eta_{\\mu\\nu}dx^\\mu dx^\\nu=-c^2d\\tau^2.
