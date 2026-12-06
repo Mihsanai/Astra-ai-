@@ -55,7 +55,8 @@ export default async function handler(req, res) {
   if (!clean.length || clean[clean.length - 1].role !== "user") return res.status(400).json({ error: "The latest message must be from the user." });
   if (clean.reduce((n, m) => n + m.content.length, 0) > 30000) return res.status(413).json({ error: "Conversation is too long. Start a new chat." });
   const canSearch = body.webSearch !== false && Boolean(process.env.TAVILY_API_KEY);
-  const conversation = [{ role: "system", content: SYSTEM_PROMPT }, ...clean];
+  const systemMessage = SYSTEM_PROMPT + (body.webSearch !== false && !process.env.TAVILY_API_KEY ? " LIVE SEARCH STATUS: Web search is not configured on this deployment. Be transparent if the user asks for live/current research; do not claim to have searched." : "");
+  const conversation = [{ role: "system", content: systemMessage }, ...clean];
   const sources = [];
   try {
     let response;
