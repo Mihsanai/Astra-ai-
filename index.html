@@ -22,7 +22,8 @@
       </a>
       <button class="new-chat-btn" id="newChat"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
       <div class="side-label">WORKSPACE</div>
-      <button class="side-link active" id="homeNav"><span>⌂</span> Explore</button>
+      <button class="side-link active" id="homeNav"><span>⌂</span> GR Tutor</button>
+      <button class="side-link" id="bankNav"><span>∑</span> Question Bank</button>
       <button class="side-link" id="historyNav"><span>◷</span> History</button>
       <div class="history-wrap">
         <div class="side-label history-heading">RECENT</div>
@@ -60,6 +61,7 @@
           </div>
           <div class="welcome-foot"><span>✦</span> Inspired by MTW. Built for rigorous learning.</div>
         </div>
+        <section class="question-bank" id="questionBank" hidden aria-label="GR question bank"><div class="bank-heading"><div class="eyebrow">MTW-INSPIRED STUDY LIBRARY</div><h2>General Relativity <span>Question Bank</span></h2><p>মূল ধারণা থেকে Graduate-level derivation—প্রশ্ন বেছে নিয়ে ধাপে ধাপে সমাধান পড়ো।</p></div><div class="bank-controls"><input id="bankSearch" type="search" placeholder="প্রশ্ন, বিষয় বা সূত্র খুঁজো..." aria-label="Search GR questions"><select id="bankLevel" aria-label="Filter by level"><option value="all">সব স্তর</option><option value="Foundation">Foundation</option><option value="Undergraduate">Undergraduate</option><option value="Graduate">Graduate</option><option value="Advanced">Advanced</option></select><select id="bankTopic" aria-label="Filter by topic"><option value="all">সব বিষয়</option></select></div><div class="bank-layout"><div class="bank-list" id="bankList"></div><article class="bank-detail" id="bankDetail"><div class="bank-empty">একটি প্রশ্ন নির্বাচন করো।</div></article></div><p class="bank-note">প্রশ্নগুলো MTW-এর বিষয়বস্তুর দ্বারা অনুপ্রাণিত মৌলিক প্রশ্ন; বইয়ের অনুশীলনী হুবহু নকল নয়।</p></section>
         <div class="messages" id="messages" aria-live="polite"></div>
       </section>
 
