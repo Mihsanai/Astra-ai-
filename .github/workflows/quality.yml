@@ -16,10 +16,13 @@ jobs:
         run: |
           node --check app.js
           node --check api/chat.js
+          node --check api/health.js
       - name: Verify required app files
         run: |
           test -s index.html
           test -s styles.css
           test -s app.js
           test -s api/chat.js
+          test -s api/health.js
+          test -s sw.js
           test -s vercel.json
