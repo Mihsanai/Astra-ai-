@@ -1,84 +1,83 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#090b12">
-  <meta name="description" content="ASTRA AI — a General Relativity tutor inspired by Misner, Thorne, and Wheeler’s Gravitation.">
-  <title>ASTRA AI — GR Tutor</title>
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2a">
+<meta name="description" content="Tawhid — The English Atelier. Learn, express and communicate with confidence.">
+<title>Tawhid — The English Atelier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101a2a;--navy2:#17263b;--ink:#182233;--gold:#c9ad78;--gold2:#e6d2a9;--ivory:#f7f4ed;--white:#fff;--muted:#aab4c2;--line:rgba(255,255,255,.12);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.top{position:sticky;top:0;z-index:20;background:rgba(16,26,42,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:17px 28px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;color:#fff}.monogram{width:38px;height:38px;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font:600 19px var(--serif);border-radius:50%}.brand strong{display:block;letter-spacing:2.4px;font-size:13px}.brand small{display:block;color:#b8c0cb;font-size:9px;letter-spacing:2px;margin-top:3px}.navlinks{display:flex;gap:26px;color:#d5d9df;font-size:12px}.navlinks a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:8px}
+.hero{background:radial-gradient(ellipse at 75% 25%,#293c56 0%,transparent 42%),linear-gradient(115deg,#101a2a,#1a2b42);color:white;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(201,173,120,.18);border-radius:50%;right:-130px;top:-180px;box-shadow:0 0 0 35px rgba(201,173,120,.025),0 0 0 75px rgba(201,173,120,.02)}.hero-inner{max-width:1180px;margin:auto;padding:88px 28px 92px;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center;position:relative;z-index:1}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold2);font-weight:700}.hero h1{font:600 clamp(48px,7vw,82px)/1.04 var(--serif);margin:22px 0 18px;letter-spacing:-2px}.hero h1 em{font-style:normal;color:var(--gold2)}.hero p{max-width:530px;color:#c4ccd6;line-height:1.85;font-size:15px}.actions{display:flex;gap:13px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:4px;font-size:12px;font-weight:700;letter-spacing:.4px;transition:.2s}.btn.gold{background:var(--gold);color:#182233}.btn.gold:hover{background:var(--gold2);transform:translateY(-2px)}.btn.ghost{border:1px solid rgba(255,255,255,.35);color:white}.btn.ghost:hover{border-color:var(--gold2);color:var(--gold2)}.portrait-wrap{display:flex;justify-content:center;position:relative}.portrait-frame{width:min(330px,78vw);aspect-ratio:1;border-radius:50%;padding:9px;border:1px solid var(--gold);background:linear-gradient(135deg,rgba(201,173,120,.22),rgba(255,255,255,.02));box-shadow:0 25px 70px #050b1477;position:relative}.portrait-frame:before{content:"";position:absolute;inset:-15px;border:1px solid rgba(201,173,120,.28);border-radius:50%}.portrait-frame img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;background:#25354b}.portrait-caption{position:absolute;bottom:0;right:-18px;background:var(--gold);color:#152237;padding:13px 18px;font:600 13px var(--serif);box-shadow:0 8px 30px #0004}
+.stats{background:#fff;border-bottom:1px solid #e9e3d8}.stats-inner{max-width:1180px;margin:auto;padding:25px 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.stat strong{display:block;font:600 19px var(--serif);color:#9a7d4c}.stat span{font-size:10px;color:#7d8490;letter-spacing:1.5px;text-transform:uppercase}
+.section{max-width:1180px;margin:auto;padding:82px 28px}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head .eyebrow{color:#9a7d4c}.section-head h2{font:600 clamp(32px,4vw,46px) var(--serif);margin:12px 0;color:#18263a}.section-head p{color:#697383;line-height:1.8;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e9e3d8;padding:27px;min-height:190px;box-shadow:0 10px 30px #1b26350a}.card .num{font:600 13px var(--serif);color:#b08e55}.card h3{font:600 21px var(--serif);margin:14px 0 9px}.card p{font-size:13px;line-height:1.8;color:#6f7886;margin:0}
+.academy{background:#eee9df}.academy .section{padding-top:78px;padding-bottom:78px}.learning-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.learn-card{background:#fff;padding:25px;border:1px solid #e3dccf;display:flex;flex-direction:column;min-height:230px}.learn-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f4efe5;color:#9a7d4c;font:600 19px var(--serif)}.learn-card h3{font:600 20px var(--serif);margin:18px 0 8px}.learn-card p{color:#6e7887;font-size:12px;line-height:1.75;flex:1}.text-btn{border:0;background:none;color:#9a7d4c;font-weight:700;font-size:11px;text-align:left;padding:10px 0 0;letter-spacing:.5px}
+.practice{background:var(--navy);color:#fff}.practice .section-head h2{color:#fff}.practice .section-head p{color:#b4bfce}.practice-box{max-width:760px;margin:auto;background:#192940;border:1px solid rgba(201,173,120,.3);padding:30px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.tab{background:transparent;color:#bdc7d4;border:1px solid #43516a;padding:9px 13px;font-size:11px;border-radius:3px}.tab.active{background:var(--gold);color:#182233;border-color:var(--gold);font-weight:700}.question{font:600 24px var(--serif);line-height:1.45;margin:10px 0 18px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{border:1px solid #42516a;background:#21334b;color:#edf1f6;text-align:left;padding:13px;font-size:13px;border-radius:3px}.answer:hover{border-color:var(--gold)}.answer.correct{border-color:#8ac5a0;background:#1c433c}.answer.wrong{border-color:#d68b8b;background:#4b2c37}.feedback{min-height:25px;color:var(--gold2);font-size:13px;margin:15px 0}.next{border:0;background:var(--gold);color:#182233;padding:11px 18px;font-weight:700;font-size:11px}.word{font:600 31px var(--serif);color:var(--gold2);margin:16px 0 8px}.meaning{color:#c3ccd7;font-size:14px;line-height:1.7}.word-controls{display:flex;gap:10px;margin-top:20px}
+.posts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.post{padding:27px;background:white;border:1px solid #e9e3d8}.post small{letter-spacing:1.6px;color:#9a7d4c;font-size:9px;font-weight:700}.post h3{font:600 21px var(--serif);margin:12px 0}.post p{font-size:13px;color:#6d7785;line-height:1.8}.post .btn{margin-top:10px}.notice{padding:15px 18px;border-left:3px solid var(--gold);background:#f0ece4;color:#697383;font-size:12px;line-height:1.7;margin-top:20px}
+.contact{background:linear-gradient(120deg,#17263b,#101a2a);color:#fff;text-align:center;padding:75px 24px}.contact h2{font:600 42px var(--serif);margin:12px 0}.contact p{color:#c0c9d4;font-size:14px;line-height:1.8}.footer{background:#0b1422;color:#8e9aaa;text-align:center;padding:22px;font-size:10px;letter-spacing:1px}.footer b{color:var(--gold2);font-weight:500}
+@media(max-width:760px){.nav{padding:13px 18px}.menu{display:block}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#101a2a;padding:20px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.hero-inner{grid-template-columns:1fr;padding:65px 22px 65px;gap:48px;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.portrait-wrap{grid-row:1}.portrait-frame{width:245px}.portrait-caption{right:-20px}.stats-inner{padding:22px 15px;gap:8px}.stat strong{font-size:16px}.stat span{font-size:8px}.section{padding:60px 20px}.cards,.learning-grid{grid-template-columns:1fr}.posts{grid-template-columns:1fr}.practice-box{padding:20px}.answers{grid-template-columns:1fr}.question{font-size:21px}.contact h2{font-size:34px}}
+</style>
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="./" aria-label="ASTRA home">
-        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.5 24.8 15.2 36.5 20l-11.7 4.8L20 36.5l-4.8-11.7L3.5 20l11.7-4.8L20 3.5Z" fill="currentColor"/><circle cx="20" cy="20" r="3.2" fill="#0b0d14"/></svg></span>
-        <span><strong>ASTRA</strong><small>GR TUTOR • MTW-INSPIRED</small></span>
-      </a>
-      <button class="new-chat-btn" id="newChat"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
-      <div class="side-label">WORKSPACE</div>
-      <button class="side-link active" id="homeNav"><span>⌂</span> GR Tutor</button>
-      <button class="side-link" id="bankNav"><span>∑</span> Question Bank</button>
-      <button class="side-link" id="historyNav"><span>◷</span> History</button>
-      <div class="history-wrap">
-        <div class="side-label history-heading">RECENT</div>
-        <div id="historyList" class="history-list"><p class="empty-history">Your conversations will appear here.</p></div><button class="side-link clear-history" id="clearHistory"><span>⌫</span> Clear all history</button>
-      </div>
-      <div class="sidebar-bottom">
-        <div class="status-line"><span class="status-dot"></span><span id="systemStatus">Checking services…</span><span class="status-right">v1.0</span></div>
-        <a class="side-link" href="https://github.com/Mihsanai/Astra-ai-" target="_blank" rel="noreferrer"><span>↗</span> About this project</a>
-        <div class="profile-chip"><div class="avatar">A</div><div><strong>ASTRA AI</strong><small>General Relativity Tutor</small></div><span class="profile-dots">•••</span></div>
-      </div>
-    </aside>
-
-    <main class="main-panel">
-      <header class="topbar">
-        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
-        <div class="breadcrumb"><span>ASTRA</span><i>/</i><strong id="topTitle">New conversation</strong></div>
-        <div class="top-actions">
-          <span class="model-pill"><span class="pulse"></span> GR TUTOR</span>
-          <button class="icon-btn" id="exportBtn" title="Export conversation" aria-label="Export conversation">⇩</button>
-          <button class="icon-btn" id="themeBtn" title="Toggle appearance" aria-label="Toggle appearance">◐</button>
-        </div>
-      </header>
-
-      <section class="conversation" id="conversation">
-        <div class="welcome" id="welcome">
-          <div class="eyebrow"><span class="eyebrow-line"></span> GENERAL RELATIVITY • MTW-INSPIRED <span class="eyebrow-line"></span></div>
-          <div class="hero-orb"><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-core">✳</div><span class="orb-star star-a">✦</span><span class="orb-star star-b">✧</span></div>
-          <h1>Understand<br><span>spacetime.</span></h1>
-          <p class="hero-copy">A focused tutor for General Relativity.<br>Explore concepts and solve problems step by step.</p>
-          <div class="suggestion-grid">
-            <button class="suggestion-card" data-prompt="Explain a fascinating idea in modern physics, starting with intuition and building up to the mathematics."><span class="suggestion-icon violet">✧</span><span><strong>Explore GR concepts</strong><small>Build intuition, then mathematics</small></span><b>↗</b></button>
-            <button class="suggestion-card" data-prompt="Find and summarize the latest important discoveries in astronomy, with reliable sources."><span class="suggestion-icon blue">⌕</span><span><strong>GR research context</strong><small>Use reliable research sources</small></span><b>↗</b></button>
-            <button class="suggestion-card" data-prompt="Help me solve a challenging mathematical problem step by step, explaining every symbol."><span class="suggestion-icon gold">∑</span><span><strong>Solve a GR problem</strong><small>Derivations and calculations</small></span><b>↗</b></button>
-            <button class="suggestion-card" data-prompt="Help me develop an original research question, assess what is already known, and map a realistic path forward."><span class="suggestion-icon green">⌘</span><span><strong>Research challenge</strong><small>Advanced GR questions</small></span><b>↗</b></button>
-          </div>
-          <div class="welcome-foot"><span>✦</span> Inspired by MTW. Built for rigorous learning.</div>
-        </div>
-        <section class="question-bank" id="questionBank" hidden aria-label="GR question bank"><div class="bank-heading"><div class="eyebrow">MTW-INSPIRED STUDY LIBRARY</div><h2>General Relativity <span>Question Bank</span></h2><p>মূল ধারণা থেকে Graduate-level derivation—প্রশ্ন বেছে নিয়ে ধাপে ধাপে সমাধান পড়ো।</p></div><div class="bank-controls"><input id="bankSearch" type="search" placeholder="প্রশ্ন, বিষয় বা সূত্র খুঁজো..." aria-label="Search GR questions"><select id="bankLevel" aria-label="Filter by level"><option value="all">সব স্তর</option><option value="Foundation">Foundation</option><option value="Undergraduate">Undergraduate</option><option value="Graduate">Graduate</option><option value="Advanced">Advanced</option></select><select id="bankTopic" aria-label="Filter by topic"><option value="all">সব বিষয়</option></select></div><div class="bank-layout"><div class="bank-list" id="bankList"></div><article class="bank-detail" id="bankDetail"><div class="bank-empty">একটি প্রশ্ন নির্বাচন করো।</div></article></div><p class="bank-note">প্রশ্নগুলো MTW-এর বিষয়বস্তুর দ্বারা অনুপ্রাণিত মৌলিক প্রশ্ন; বইয়ের অনুশীলনী হুবহু নকল নয়।</p></section>
-        <div class="messages" id="messages" aria-live="polite"></div>
-      </section>
-
-      <footer class="composer-area">
-        <div class="composer" id="composer">
-          <textarea id="promptInput" rows="1" placeholder="Ask a General Relativity question..." aria-label="Ask the GR Tutor"></textarea>
-          <div class="composer-tools">
-            <div class="composer-hints"><span class="hint-symbol">✧</span><span>Answers in Bengali or English</span><span class="hint-divider"></span><label class="search-toggle"><input type="checkbox" id="webToggle" checked><span class="toggle-track"></span> Web search</label></div>
-            <button class="send-btn" id="sendBtn" aria-label="Send message"><span>Send</span><b>↑</b></button>
-          </div>
-        </div>
-        <p class="disclaimer">ASTRA can make mistakes. Verify important information with reliable sources.</p>
-      </footer>
-    </main>
-  </div>
-  <div class="mobile-scrim" id="scrim"></div>
-  <script src="./gr-bank.js" defer></script>
-  <script src="./app.js" defer></script>
-</body>
-</html>
+<header class="top"><nav class="nav">
+<a class="brand" href="#home"><span class="monogram">T</span><span><strong>TAWHID</strong><small>THE ENGLISH ATELIER</small></span></a>
+<button class="menu" id="menuBtn" aria-label="Open navigation">MENU</button>
+<div class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#academy">ACADEMY</a><a href="#practice">PRACTICE</a><a href="#journal">JOURNAL</a><a href="#contact">CONTACT</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">A PERSONAL ENGLISH LEARNING EXPERIENCE</div><h1>Words shape<br><em>your world.</em></h1><p>Welcome to a space dedicated to learning, expression and confident communication. Explore English through clear lessons, thoughtful practice and a passion for language.</p><div class="actions"><a class="btn gold" href="#academy">EXPLORE THE ACADEMY&nbsp; ↗</a><a class="btn ghost" href="https://www.facebook.com/share/1A7oAgvhne/" target="_blank" rel="noopener">FACEBOOK PROFILE&nbsp; ↗</a></div></div>
+<div class="portrait-wrap"><div class="portrait-frame"><img id="tawhidPhoto" alt="Portrait of Tawhid" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%2325354b'/%3E%3Ctext x='50%25' y='55%25' fill='%23d8c49a' font-size='130' text-anchor='middle' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E"><div class="portrait-caption">Meet Tawhid</div></div></div>
+</div></section>
+<div class="stats"><div class="stats-inner"><div class="stat"><strong>Learn</strong><span>Build strong foundations</span></div><div class="stat"><strong>Express</strong><span>Find your own voice</span></div><div class="stat"><strong>Communicate</strong><span>Speak with confidence</span></div></div></div>
+<section class="section" id="about"><div class="section-head"><div class="eyebrow">THE PERSON BEHIND THE PLATFORM</div><h2>A little about Tawhid</h2><p>An English-focused personal platform designed to share learning resources, ideas and practical ways to become a more confident communicator.</p></div><div class="cards">
+<article class="card"><div class="num">01 / PROFILE</div><h3>Personal Introduction</h3><p>This space will feature Tawhid’s approved biography, background and personal introduction. Details will be added only when verified.</p></article>
+<article class="card"><div class="num">02 / PASSION</div><h3>English & Communication</h3><p>A place to explore language, vocabulary, grammar, writing and the art of expressing ideas clearly.</p></article>
+<article class="card"><div class="num">03 / CONNECT</div><h3>Stay Connected</h3><p>Visit Tawhid’s Facebook profile for his public updates and follow his journey.</p><a class="text-btn" href="https://www.facebook.com/share/1A7oAgvhne/" target="_blank" rel="noopener">VISIT FACEBOOK ↗</a></article>
+</div></section>
+<section class="academy" id="academy"><div class="section"><div class="section-head"><div class="eyebrow">THE LEARNING SPACE</div><h2>The English Academy</h2><p>Short, focused learning paths for stronger English—one skill at a time.</p></div><div class="learning-grid">
+<article class="learn-card"><div class="learn-icon">A</div><h3>Grammar Studio</h3><p>Understand sentence structure, tenses, articles, prepositions and common grammar patterns.</p><button class="text-btn" onclick="selectTab('grammar')">START LEARNING ↗</button></article>
+<article class="learn-card"><div class="learn-icon">✦</div><h3>Vocabulary Atelier</h3><p>Build a useful vocabulary with definitions, examples and practical word review.</p><button class="text-btn" onclick="selectTab('vocab')">EXPLORE WORDS ↗</button></article>
+<article class="learn-card"><div class="learn-icon">✎</div><h3>Writing Workshop</h3><p>Develop clear paragraphs, better sentence flow, formal writing and everyday expression.</p><a class="text-btn" href="#practice">PRACTISE NOW ↗</a></article>
+<article class="learn-card"><div class="learn-icon">◎</div><h3>Speaking Practice</h3><p>Use guided prompts to practise introductions, opinions and everyday conversations.</p><a class="text-btn" href="#practice">VIEW PRACTICE ↗</a></article>
+<article class="learn-card"><div class="learn-icon">▤</div><h3>Reading Room</h3><p>Improve comprehension by reading short passages and checking your understanding.</p><a class="text-btn" href="#practice">READ & LEARN ↗</a></article>
+<article class="learn-card"><div class="learn-icon">✓</div><h3>Quick Assessments</h3><p>Test what you know with short interactive questions and instant feedback.</p><a class="text-btn" href="#practice">TAKE A QUIZ ↗</a></article>
+</div></div></section>
+<section class="practice" id="practice"><div class="section"><div class="section-head"><div class="eyebrow">LEARN BY DOING</div><h2>Practice Room</h2><p>Try a short grammar challenge or explore a new word. More lessons can be added over time.</p></div>
+<div class="practice-box"><div class="tabs"><button class="tab active" id="grammarTab" onclick="selectTab('grammar')">GRAMMAR QUIZ</button><button class="tab" id="vocabTab" onclick="selectTab('vocab')">WORD OF THE MOMENT</button></div>
+<div id="quizPanel"><div class="eyebrow">QUESTION <span id="qNumber">01</span> / 05</div><div class="question" id="question">Choose the correct sentence.</div><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="next" id="nextBtn" onclick="nextQuestion()">NEXT QUESTION →</button></div>
+<div id="vocabPanel" hidden><div class="eyebrow">VOCABULARY COLLECTION</div><div class="word" id="word">Articulate</div><div class="meaning" id="meaning">Able to express ideas clearly and effectively.</div><div class="meaning" id="example" style="margin-top:10px;color:#e3d4b6">Example: She gave an articulate explanation of the topic.</div><div class="word-controls"><button class="next" onclick="prevWord()">← PREVIOUS</button><button class="next" onclick="nextWord()">NEXT WORD →</button></div></div>
+</div></div></section>
+<section class="section" id="journal"><div class="section-head"><div class="eyebrow">THOUGHTS & UPDATES</div><h2>The Journal</h2><p>Selected writing and public updates from Tawhid will be featured here.</p></div>
+<div class="posts"><article class="post"><small>FACEBOOK · PUBLIC PROFILE</small><h3>Follow Tawhid’s updates</h3><p>Visit the official Facebook profile to see the latest public posts. Individual posts can be featured here when their direct links and publication permission are provided.</p><a class="btn gold" href="https://www.facebook.com/share/1A7oAgvhne/" target="_blank" rel="noopener">VIEW FACEBOOK ↗</a></article><article class="post"><small>COMING SOON · PERSONAL WRITING</small><h3>Ideas worth sharing</h3><p>This section is reserved for Tawhid’s own articles, English-learning notes and selected reflections. No posts or quotations have been invented.</p><a class="text-btn" href="#contact">SUGGEST A TOPIC ↗</a></article></div>
+<div class="notice">Facebook’s shared profile link could not be read automatically here. For accuracy, the site currently links to the profile rather than reproducing unverified biography details or posts. Add direct public-post links to feature the actual posts.</div>
+</section>
+<section class="contact" id="contact"><div class="eyebrow">LET’S CONNECT</div><h2>Language opens doors.</h2><p>Follow Tawhid and keep learning, one expression at a time.</p><a class="btn gold" href="https://www.facebook.com/share/1A7oAgvhne/" target="_blank" rel="noopener">CONNECT ON FACEBOOK ↗</a></section>
+</main>
+<footer class="footer">© <span id="year"></span> <b>TAWHID — THE ENGLISH ATELIER</b> · LEARN. EXPRESS. COMMUNICATE.</footer>
+<script>
+const photoUrl='https://raw.githubusercontent.com/Mihsanai/Astra-ai-/main/assets/tawhid-photo.webp.b64';
+fetch(photoUrl).then(r=>{if(!r.ok)throw Error('photo');return r.text()}).then(b64=>{document.getElementById('tawhidPhoto').src='data:image/webp;base64,'+b64.trim()}).catch(()=>{});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+const qs=[
+{q:'Choose the grammatically correct sentence.',a:['She go to school every day.','She goes to school every day.','She going to school every day.','She gone to school every day.'],c:1,e:'With he, she or it in the simple present, the main verb usually takes -s or -es.'},
+{q:'Complete the sentence: “I have lived here ___ 2020.”',a:['for','since','during','from'],c:1,e:'Use “since” with a starting point in time. Use “for” with a duration.'},
+{q:'Which word is an adjective?',a:['Beauty','Beautiful','Beautifully','Beautify'],c:1,e:'“Beautiful” describes a noun, so it is an adjective.'},
+{q:'Choose the correct article: “She is ___ honest person.”',a:['a','an','the','no article'],c:1,e:'“Honest” begins with a vowel sound, so use “an”.'},
+{q:'Choose the correct passive form: “They built the bridge.”',a:['The bridge is built by them.','The bridge was built by them.','The bridge has build by them.','The bridge built them.'],c:1,e:'The active sentence is in the simple past, so the passive uses “was/were + past participle”.'}
+];
+let qi=0,answered=false;
+function renderQ(){answered=false;let q=qs[qi];document.getElementById('qNumber').textContent=String(qi+1).padStart(2,'0');document.getElementById('question').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('nextBtn').textContent=qi===qs.length-1?'RESTART QUIZ ↻':'NEXT QUESTION →';let box=document.getElementById('answers');box.innerHTML='';q.a.forEach((v,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>answer(i);box.appendChild(b)})}
+function answer(i){if(answered)return;answered=true;let q=qs[qi];document.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===q.c)b.classList.add('correct');else if(j===i)b.classList.add('wrong')});document.getElementById('feedback').textContent=(i===q.c?'Correct. ':'Not quite. ')+q.e}
+function nextQuestion(){if(!answered){document.getElementById('feedback').textContent='Choose an answer first.';return}qi=(qi+1)%qs.length;renderQ()}
+const words=[['Articulate','Able to express ideas clearly and effectively.','She gave an articulate explanation of the topic.'],['Resilient','Able to recover and keep going after difficulty.','A resilient learner treats mistakes as opportunities.'],['Meticulous','Very careful and attentive to detail.','He is meticulous about his written work.'],['Concise','Giving information clearly in a few words.','A concise answer can be powerful.'],['Eloquent','Fluent, persuasive and expressive in speaking or writing.','Her eloquent speech inspired the audience.']];
+let wi=0;function renderWord(){let w=words[wi];document.getElementById('word').textContent=w[0];document.getElementById('meaning').textContent=w[1];document.getElementById('example').textContent='Example: '+w[2]}
+function nextWord(){wi=(wi+1)%words.length;renderWord()}function prevWord(){wi=(wi+words.length-1)%words.length;renderWord()}
+function selectTab(tab){let g=tab==='grammar';document.getElementById('grammarTab').classList.toggle('active',g);document.getElementById('vocabTab').classList.toggle('active',!g);document.getElementById('quizPanel').hidden=!g;document.getElementById('vocabPanel').hidden=g;document.getElementById('practice').scrollIntoView({behavior:'smooth',block:'start'})}
+renderQ();renderWord();
+</script>
+</body></html>
