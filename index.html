@@ -59,7 +59,7 @@
 <footer class="footer">© <span id="year"></span> <b>TAWHID — THE ENGLISH ATELIER</b> · LEARN. EXPRESS. COMMUNICATE.</footer>
 <script>
 const photoUrl='https://raw.githubusercontent.com/Mihsanai/Astra-ai-/main/assets/tawhid-photo.webp.b64';
-fetch(photoUrl).then(r=>{if(!r.ok)throw Error('photo');return r.text()}).then(b64=>{document.getElementById('tawhidPhoto').src='data:image/webp;base64,'+b64.trim()}).catch(()=>{});
+fetch(photoUrl).then(r=>{if(!r.ok)throw Error('photo');return r.text()}).then(b64=>{document.getElementById('tawhidPhoto').src='data:image/jpeg;base64,'+b64.trim()}).catch(()=>{});
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
 document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
