@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2a">
+<title>Admin Demo — Tawhid | The English Atelier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101a2a;--navy2:#192940;--gold:#c9ad78;--gold2:#e6d2a9;--ivory:#f7f4ed;--ink:#182233;--muted:#697383;--line:#e9e3d8;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% 15%,#293c56 0%,transparent 38%),linear-gradient(120deg,#101a2a,#1a2b42);font-family:var(--sans);color:var(--ink);display:flex;flex-direction:column}
+header{height:76px;border-bottom:1px solid #ffffff20;display:flex;align-items:center;padding:0 5vw;color:#fff}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}.monogram{width:39px;height:39px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font:600 19px var(--serif)}.brand strong{display:block;letter-spacing:2.4px;font-size:13px}.brand small{display:block;color:#b8c0cb;font-size:9px;letter-spacing:2px;margin-top:3px}
+main{width:min(100% - 32px,460px);margin:auto;padding:54px 0}.card{background:var(--ivory);border:1px solid #e6d2a9;box-shadow:0 24px 80px #050b1466;padding:38px 36px}.eyebrow{font-size:10px;letter-spacing:2.7px;color:#9a7d4c;font-weight:700}.card h1{font:600 38px/1.15 var(--serif);margin:13px 0 8px;color:var(--navy)}.sub{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 25px}.demo{display:inline-flex;align-items:center;gap:7px;background:#efe7d8;border:1px solid #ddc99f;color:#765d31;padding:7px 10px;font-size:9px;font-weight:700;letter-spacing:1.3px;margin-bottom:22px}.demo:before{content:"";width:6px;height:6px;border-radius:50%;background:#b18a49}
+label{display:block;font-size:11px;font-weight:700;letter-spacing:.4px;color:#29364a;margin:16px 0 7px}input{width:100%;border:1px solid #d9d5cc;background:#fff;padding:13px 14px;font:14px var(--sans);color:var(--ink);outline:none;border-radius:2px}input:focus{border-color:#ad8d56;box-shadow:0 0 0 3px #c9ad7825}.submit{width:100%;border:0;background:var(--gold);color:#182233;padding:14px;margin-top:23px;font:700 11px var(--sans);letter-spacing:1px;cursor:pointer;transition:.2s}.submit:hover{background:var(--gold2);transform:translateY(-1px)}.error{min-height:19px;margin:10px 0 0;color:#a13f3f;font-size:12px}.hint{margin-top:19px;padding:12px;background:#eee9df;color:#596273;font-size:11px;line-height:1.7}.hint b{color:#26354a}.foot{text-align:center;color:#b8c0cb;font-size:10px;letter-spacing:1px;margin-top:20px}
+.dashboard{text-align:center}.dashboard .mark{width:54px;height:54px;border:1px solid #9dbda5;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;color:#477d5b;font-size:25px}.dashboard h2{font:600 30px var(--serif);margin:0 0 9px}.dashboard p{color:var(--muted);font-size:13px;line-height:1.7}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:25px 0}.tile{background:#fff;border:1px solid var(--line);padding:16px 10px;text-align:left}.tile strong{display:block;font:600 16px var(--serif);color:#9a7d4c}.tile span{font-size:10px;color:var(--muted)}.logout{background:transparent;border:1px solid #b7aa91;padding:11px 18px;font:700 10px var(--sans);letter-spacing:1px;color:var(--navy);cursor:pointer}
+@media(max-width:480px){.card{padding:30px 23px}.card h1{font-size:33px}header{height:68px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./"><span class="monogram">T</span><span><strong>TAWHID</strong><small>THE ENGLISH ATELIER</small></span></a></header>
+<main>
+<section class="card" aria-label="Demo admin sign in">
+<div id="loginView">
+<div class="eyebrow">THE ENGLISH ATELIER</div>
+<h1>Admin Access</h1>
+<p class="sub">A private-looking demo entrance for the website interface.</p>
+<div class="demo">DEMO ONLY · NOT A REAL ADMIN LOGIN</div>
+<form id="loginForm">
+<label for="username">Username</label>
+<input id="username" name="username" type="text" placeholder="Enter demo username" autocomplete="off" required>
+<label for="password">Password</label>
+<input id="password" name="password" type="password" placeholder="Enter demo password" autocomplete="new-password" required>
+<button class="submit" type="submit">SIGN IN&nbsp; ↗</button>
+<p class="error" id="error" role="status" aria-live="polite"></p>
+</form>
+<div class="hint"><b>Demo credentials</b><br>Username: <code>admin</code><br>Password: <code>demo123</code><br><br>This page checks these demo values only. It does not collect, save, or send passwords.</div>
+</div>
+<div id="dashboardView" class="dashboard" hidden>
+<div class="mark">✓</div>
+<div class="eyebrow">DEMO SESSION ACTIVE</div>
+<h2>Welcome, Admin.</h2>
+<p>You have entered the sample dashboard for Tawhid — The English Atelier.</p>
+<div class="tiles"><div class="tile"><strong>Academy</strong><span>Learning sections</span></div><div class="tile"><strong>Journal</strong><span>Posts & updates</span></div><div class="tile"><strong>Practice</strong><span>Grammar activities</span></div><div class="tile"><strong>Profile</strong><span>Website information</span></div></div>
+<p>This is a visual demonstration, not a live content-management system.</p>
+<button class="logout" id="logout" type="button">LOG OUT</button>
+</div>
+</section>
+<div class="foot">© <span id="year"></span> TAWHID — THE ENGLISH ATELIER</div>
+</main>
+<script>
+const form=document.getElementById('loginForm');
+const error=document.getElementById('error');
+const loginView=document.getElementById('loginView');
+const dashboardView=document.getElementById('dashboardView');
+document.getElementById('year').textContent=new Date().getFullYear();
+form.addEventListener('submit',function(event){
+ event.preventDefault();
+ const username=document.getElementById('username').value.trim();
+ const password=document.getElementById('password').value;
+ if(username==='admin' && password==='demo123'){
+  error.textContent='';
+  loginView.hidden=true;
+  dashboardView.hidden=false;
+ }else{
+  error.textContent='Those demo credentials do not match. Please try again.';
+ }
+});
+document.getElementById('logout').addEventListener('click',function(){
+ form.reset();
+ dashboardView.hidden=true;
+ loginView.hidden=false;
+});
+</script>
+</body>
+</html>
